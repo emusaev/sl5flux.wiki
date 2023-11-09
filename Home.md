@@ -1,7 +1,7 @@
 ### Calculations for the D=10 case
 
-1. Variation of field strengths:
- * [F1_variation](https://github.com/emusaev/gengensugra/blob/main/F1-flux_variation.tex)
- * [F3_variation](https://github.com/emusaev/gengensugra/blob/main/F3-flux_variation.tex)
- * [u-decomposition](https://github.com/emusaev/gengensugra/blob/main/u_decomposition.tex)
+1. Transformation of field strengths:
+ * Variation of the 2-form and the 3-form field strengths [FAB_variation](https://github.com/emusaev/sl5flux/blob/main/F(A%2CB)_variation_1512.tex)
+ * Lie transformation rule for the 4-form field strength [Lie_F4](https://github.com/emusaev/sl5flux/blob/main/F(C)_Lie.tex)
+ * Check of the variation is performed in two steps [Var_F4(1)](https://github.com/emusaev/sl5flux/blob/main/F(C)_variation_dropped_partial(A).tex), [Var_F4(2)](https://github.com/emusaev/sl5flux/blob/main/F(C)_variation_dropped_partial(dA).tex)
 
