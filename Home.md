@@ -22,7 +22,7 @@
  * [Check of BI 6](https://github.com/emusaev/sl5flux/blob/main/6_FmuAB_Bianchi_check.tex)
  * [Check of BI 7](https://github.com/emusaev/sl5flux/blob/main/7_FABCD_Bianchi_check.tex)
  * [Check of BI 8](https://github.com/emusaev/sl5flux/blob/main/8_FMNmunu_Bianchi_check.tex)
- * [Check of BI 9](https://github.com/emusaev/sl5flux/blob/main/9_Bianchi_check.tex)
+ * [Check of BI 9](https://github.com/emusaev/sl5flux/blob/main/9_Bianchi_derivation.tex)
 
 3. Complementary calculation for the transition from curved to flat indices (Appendix D)
 
