@@ -15,14 +15,14 @@
  * [Bianchi 6](https://github.com/emusaev/sl5flux/blob/main/BI6_curved.tex)
  * [Bianchi 7](https://github.com/emusaev/sl5flux/blob/main/BI7_curved.tex)
  * [Bianchi 8](https://github.com/emusaev/sl5flux/blob/main/BI8_curved.tex)
- * [Bianchi 9](https://github.com/emusaev/sl5flux/blob/main/BI9_curved.tex)
+ * [Bianchi 9](https://github.com/emusaev/sl5flux/blob/main/9_Bianchi_derivation.tex9_SL5_BI_check.tex)
  
 2. Explicit check of new Bianchi identities
  * [Check of BI 4](https://github.com/emusaev/sl5flux/blob/main/4_Fmu_Bianchi(external)_check.tex)
  * [Check of BI 6](https://github.com/emusaev/sl5flux/blob/main/6_FmuAB_Bianchi_check.tex)
  * [Check of BI 7](https://github.com/emusaev/sl5flux/blob/main/7_FABCD_Bianchi_check.tex)
  * [Check of BI 8](https://github.com/emusaev/sl5flux/blob/main/8_FMNmunu_Bianchi_check.tex)
- * [Check of BI 9](https://github.com/emusaev/sl5flux/blob/main/9_Bianchi_derivation.tex)
+ * [Check of BI 9](https://github.com/emusaev/sl5flux/blob/main/9_SL5_BI_check.tex)
 
 3. Complementary calculation for the transition from curved to flat indices (Appendix D)
 
